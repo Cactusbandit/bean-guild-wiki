@@ -1,0 +1,1 @@
+# bean-guild-wiki
